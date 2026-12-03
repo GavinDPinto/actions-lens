@@ -1,0 +1,41 @@
+{
+  "total_count": 3,
+  "workflows": [
+    {
+      "id": 555,
+      "node_id": "W_1",
+      "name": "CI",
+      "path": ".github/workflows/ci.yml",
+      "state": "active",
+      "created_at": "2025-01-01T00:00:00.000Z",
+      "updated_at": "2026-09-01T00:00:00.000Z",
+      "url": "https://api.github.com/x",
+      "html_url": "https://github.com/octo-org/demo-app/blob/main/.github/workflows/ci.yml",
+      "badge_url": "https://github.com/x/badge.svg"
+    },
+    {
+      "id": 556,
+      "node_id": "W_2",
+      "name": "Release",
+      "path": ".github/workflows/release.yml",
+      "state": "disabled_manually",
+      "created_at": "2025-01-01T00:00:00.000Z",
+      "updated_at": "2026-09-01T00:00:00.000Z",
+      "url": "https://api.github.com/x",
+      "html_url": "https://github.com/x",
+      "badge_url": "https://github.com/x/badge.svg"
+    },
+    {
+      "id": 557,
+      "node_id": "W_3",
+      "name": "pages-build-deployment",
+      "path": "dynamic/pages/pages-build-deployment",
+      "state": "active",
+      "created_at": "2025-01-01T00:00:00.000Z",
+      "updated_at": "2026-09-01T00:00:00.000Z",
+      "url": "https://api.github.com/x",
+      "html_url": "https://github.com/x",
+      "badge_url": "https://github.com/x/badge.svg"
+    }
+  ]
+}
