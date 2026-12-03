@@ -1,0 +1,89 @@
+﻿2026-10-01T12:00:06.0001000Z Current runner version: '2.329.0'
+2026-10-01T12:00:06.0002000Z ##[group]Operating System
+2026-10-01T12:00:06.0002100Z Ubuntu
+2026-10-01T12:00:06.0002200Z 24.04.3
+2026-10-01T12:00:06.0002300Z ##[endgroup]
+2026-10-01T12:00:07.0005000Z Prepare workflow directory
+2026-10-01T12:00:08.0001000Z Complete job name: test (ubuntu-latest, 20)
+2026-10-01T12:00:08.0002000Z ##[group]Run actions/checkout@v4
+2026-10-01T12:00:08.0002100Z with:
+2026-10-01T12:00:08.0002200Z   repository: octo-org/demo-app
+2026-10-01T12:00:08.0002300Z ##[endgroup]
+2026-10-01T12:00:09.0001000Z Syncing repository: octo-org/demo-app
+2026-10-01T12:00:10.0001000Z ##[group]Run actions/setup-node@v4
+2026-10-01T12:00:10.0001100Z with:
+2026-10-01T12:00:10.0001200Z   node-version: 20
+2026-10-01T12:00:10.0001300Z ##[endgroup]
+2026-10-01T12:00:12.0000000Z Found in cache @ /opt/hostedtoolcache/node/20.19.5/x64
+2026-10-01T12:00:18.0001000Z ##[group]Run npm ci
+2026-10-01T12:00:18.0001100Z npm ci
+2026-10-01T12:00:18.0001200Z shell: /usr/bin/bash -e {0}
+2026-10-01T12:00:18.0001300Z ##[endgroup]
+2026-10-01T12:00:30.0000000Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory.
+2026-10-01T12:00:45.0000000Z Error: Cannot find module 'fsevents' (optional dependency, skipped on linux)
+2026-10-01T12:01:40.0100000Z added 512 packages, and audited 513 packages in 82s
+2026-10-01T12:01:40.1234567Z ##[group]Run npm test || (echo "Error: unit tests failed" && exit 1)
+2026-10-01T12:01:40.1234567Z npm test || (echo "Error: unit tests failed" && exit 1)
+2026-10-01T12:01:40.1234567Z shell: /usr/bin/bash -e {0}
+2026-10-01T12:01:40.1234567Z env:
+2026-10-01T12:01:40.1234567Z   CI: true
+2026-10-01T12:01:40.1234567Z ##[endgroup]
+2026-10-01T12:01:41.0000000Z 
+2026-10-01T12:01:41.0000000Z > demo-app@1.0.0 test
+2026-10-01T12:01:41.0000000Z > vitest run
+2026-10-01T12:01:41.0000000Z 
+2026-10-01T12:01:42.0000000Z [1m[46m RUN [49m[22m [36mv3.2.4 [39m[90m/home/runner/work/demo-app/demo-app[39m
+2026-10-01T12:01:43.0000000Z  [32m✓[39m src/module01.test.ts [2m(3 tests)[22m[90m 7ms[39m
+2026-10-01T12:01:44.0000000Z  [32m✓[39m src/module02.test.ts [2m(4 tests)[22m[90m 14ms[39m
+2026-10-01T12:01:45.0000000Z  [32m✓[39m src/module03.test.ts [2m(5 tests)[22m[90m 21ms[39m
+2026-10-01T12:01:46.0000000Z  [32m✓[39m src/module04.test.ts [2m(6 tests)[22m[90m 28ms[39m
+2026-10-01T12:01:47.0000000Z  [32m✓[39m src/module05.test.ts [2m(7 tests)[22m[90m 35ms[39m
+2026-10-01T12:01:48.0000000Z  [32m✓[39m src/module06.test.ts [2m(8 tests)[22m[90m 42ms[39m
+2026-10-01T12:01:49.0000000Z  [32m✓[39m src/module07.test.ts [2m(9 tests)[22m[90m 49ms[39m
+2026-10-01T12:01:50.0000000Z  [32m✓[39m src/module08.test.ts [2m(10 tests)[22m[90m 56ms[39m
+2026-10-01T12:01:51.0000000Z  [32m✓[39m src/module09.test.ts [2m(11 tests)[22m[90m 63ms[39m
+2026-10-01T12:01:52.0000000Z  [32m✓[39m src/module10.test.ts [2m(12 tests)[22m[90m 70ms[39m
+2026-10-01T12:01:53.0000000Z  [32m✓[39m src/module11.test.ts [2m(13 tests)[22m[90m 77ms[39m
+2026-10-01T12:01:54.0000000Z  [32m✓[39m src/module12.test.ts [2m(14 tests)[22m[90m 84ms[39m
+2026-10-01T12:01:55.0000000Z  [32m✓[39m src/module13.test.ts [2m(15 tests)[22m[90m 91ms[39m
+2026-10-01T12:01:56.0000000Z  [32m✓[39m src/module14.test.ts [2m(16 tests)[22m[90m 98ms[39m
+2026-10-01T12:01:57.0000000Z  [32m✓[39m src/module15.test.ts [2m(17 tests)[22m[90m 105ms[39m
+2026-10-01T12:01:58.0000000Z  [32m✓[39m src/module16.test.ts [2m(18 tests)[22m[90m 112ms[39m
+2026-10-01T12:01:59.0000000Z  [32m✓[39m src/module17.test.ts [2m(19 tests)[22m[90m 119ms[39m
+2026-10-01T12:02:00.0000000Z  [32m✓[39m src/module18.test.ts [2m(20 tests)[22m[90m 126ms[39m
+2026-10-01T12:02:01.0000000Z  [32m✓[39m src/module19.test.ts [2m(21 tests)[22m[90m 133ms[39m
+2026-10-01T12:02:02.0000000Z  [32m✓[39m src/module20.test.ts [2m(22 tests)[22m[90m 140ms[39m
+2026-10-01T12:02:03.0000000Z  [32m✓[39m src/module21.test.ts [2m(23 tests)[22m[90m 147ms[39m
+2026-10-01T12:02:04.0000000Z  [32m✓[39m src/module22.test.ts [2m(24 tests)[22m[90m 154ms[39m
+2026-10-01T12:02:05.0000000Z  [32m✓[39m src/module23.test.ts [2m(25 tests)[22m[90m 161ms[39m
+2026-10-01T12:02:06.0000000Z  [32m✓[39m src/module24.test.ts [2m(26 tests)[22m[90m 168ms[39m
+2026-10-01T12:02:07.0000000Z  [32m✓[39m src/module25.test.ts [2m(27 tests)[22m[90m 175ms[39m
+2026-10-01T12:02:08.0000000Z  [32m✓[39m src/module26.test.ts [2m(28 tests)[22m[90m 182ms[39m
+2026-10-01T12:02:09.0000000Z  [32m✓[39m src/module27.test.ts [2m(29 tests)[22m[90m 189ms[39m
+2026-10-01T12:02:10.0000000Z  [32m✓[39m src/module28.test.ts [2m(30 tests)[22m[90m 196ms[39m
+2026-10-01T12:02:11.0000000Z  [32m✓[39m src/module29.test.ts [2m(31 tests)[22m[90m 203ms[39m
+2026-10-01T12:02:12.0000000Z  [32m✓[39m src/module30.test.ts [2m(32 tests)[22m[90m 210ms[39m
+2026-10-01T12:02:58.0000000Z  [31m❯[39m src/math.test.ts [2m(4 tests | [22m[31m1 failed[39m[2m)[22m
+2026-10-01T12:02:58.0000100Z [41m[1m FAIL [22m[49m src/math.test.ts[2m > [22madd[2m > [22madds numbers
+2026-10-01T12:02:58.0000200Z [31m[1mAssertionError[22m: expected 3 to be 4 // Object.is equality[39m
+2026-10-01T12:02:58.0000300Z 
+2026-10-01T12:02:58.0000400Z [32m- Expected[39m
+2026-10-01T12:02:58.0000500Z [31m+ Received[39m
+2026-10-01T12:02:58.0000600Z 
+2026-10-01T12:02:58.0000700Z [32m- 4[39m
+2026-10-01T12:02:58.0000800Z [31m+ 3[39m
+2026-10-01T12:02:58.0000900Z 
+2026-10-01T12:02:59.0000000Z [36m [2m❯[22m src/math.test.ts:[2m7:20[22m[39m
+2026-10-01T12:02:59.0000100Z       5|   it('adds numbers', () => {
+2026-10-01T12:02:59.0000200Z       6|     expect(add(1, 2)).toBe(3);
+2026-10-01T12:02:59.0000300Z       7|     expect(add(1, 2)).toBe(4);
+2026-10-01T12:02:59.0000400Z        |                    ^
+2026-10-01T12:02:59.0000500Z       8|   });
+2026-10-01T12:03:00.0000000Z 
+2026-10-01T12:03:00.0000100Z [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m30 passed[39m[22m[90m (31)[39m
+2026-10-01T12:03:00.0000200Z [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m526 passed[39m[22m[90m (527)[39m
+2026-10-01T12:03:04.0000000Z unit tests failed
+2026-10-01T12:03:05.0000000Z ##[error]Process completed with exit code 1.
+2026-10-01T12:03:05.0500000Z Post job cleanup.
+2026-10-01T12:03:05.0600000Z [command]/usr/bin/git version
+2026-10-01T12:03:06.0000000Z Cleaning up orphan processes
