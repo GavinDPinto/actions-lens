@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Actions Lens options</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="/icons/icon-48.png" width="32" height="32" alt="" />
+        <h1>Actions Lens</h1>
+      </header>
+
+      <section aria-labelledby="token-heading">
+        <h2 id="token-heading">GitHub access token <span class="optional">optional</span></h2>
+        <p>
+          Without a token, Actions Lens works on public repositories with GitHub's limit of
+          60 API requests per hour. A token lets it read private repositories and raises the
+          limit to 5,000 per hour.
+        </p>
+        <details>
+          <summary>Which token should I create?</summary>
+          <ul>
+            <li>
+              <strong>Fine-grained token (recommended):</strong>
+              <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">create one</a>,
+              pick the repositories, and grant <em>Repository permissions → Actions: Read-only</em>
+              (Metadata: Read-only is added automatically). Nothing else is needed.
+            </li>
+            <li>
+              <strong>Classic token:</strong> no scopes for public repositories only, or the
+              <code>repo</code> scope for private ones.
+            </li>
+            <li>For organizations that use SAML SSO, authorize the token for that organization.</li>
+          </ul>
+        </details>
+
+        <form id="token-form" autocomplete="off">
+          <label for="token">Personal access token</label>
+          <div class="row">
+            <input id="token" name="token" type="password" spellcheck="false" placeholder="github_pat_… or ghp_…" />
+            <button type="button" id="toggle" class="btn" aria-pressed="false">Show</button>
+          </div>
+          <div class="row actions">
+            <button type="submit" class="btn btn-primary">Save token</button>
+            <button type="button" id="test" class="btn">Test</button>
+            <button type="button" id="clear" class="btn btn-danger">Remove token</button>
+          </div>
+          <p id="token-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="note">
+          The token is stored only in this browser (<code>chrome.storage.local</code>), is never synced,
+          and is sent only to <code>api.github.com</code>.
+        </p>
+      </section>
+
+      <section aria-labelledby="display-heading">
+        <h2 id="display-heading">Display</h2>
+        <label for="slowest">Highlight the slowest steps</label>
+        <div class="row">
+          <select id="slowest">
+            <option value="0">Off</option>
+            <option value="1">Top 1</option>
+            <option value="3">Top 3</option>
+            <option value="5">Top 5</option>
+            <option value="10">Top 10</option>
+          </select>
+        </div>
+        <p id="display-status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>
