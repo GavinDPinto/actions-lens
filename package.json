@@ -1,0 +1,25 @@
+{
+  "name": "actions-lens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Timing charts, jump-to-error and copyable failure context for GitHub Actions run pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "zip": "node scripts/zip.mjs",
+    "package": "npm run typecheck && npm test && npm run build && npm run zip",
+    "smoke": "node scripts/smoke.mjs",
+    "screenshots": "node scripts/smoke.mjs --screenshots"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "@types/node": "^22.20.5",
+    "jsdom": "^30.1.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.0"
+  }
+}
